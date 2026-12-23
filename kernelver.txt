@@ -1,0 +1,4 @@
+[nikola@archlinux zen-kernel]$ uname -r
+7.3.6-zen1-zen-kernel
+[nikola@archlinux zen-kernel]$ make kernelversion
+7.3.6-zen1
